@@ -5,3 +5,8 @@
 2026-11-28T12:30:00Z|Blackburn Rovers|Charlton Athletic|Charlton Athletic
 2026-11-28T12:30:00Z|Lincoln City|Wolverhampton Wanderers|Wolverhampton Wanderers
 2026-11-29T16:30:00Z|TSG Hoffenheim|Augsburg|Augsburg
+2026-12-05T14:30:00Z|Augsburg|1. FC Köln|Draw
+2026-12-05T15:00:00Z|Manchester United|Coventry City|Coventry City
+2026-12-05T15:00:00Z|Leeds United|Ipswich Town|Ipswich Town
+2026-12-05T15:00:00Z|Charlton Athletic|Birmingham City|Charlton Athletic
+2026-12-05T15:00:00Z|Cardiff City|Lincoln City|Lincoln City
