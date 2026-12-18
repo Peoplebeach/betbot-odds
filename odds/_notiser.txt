@@ -13,3 +13,4 @@
 2026-12-08T19:45:00Z|Wrexham AFC|Charlton Athletic|Charlton Athletic
 2026-12-08T19:45:00Z|Queens Park Rangers|Wolverhampton Wanderers|Queens Park Rangers
 2026-12-13T16:30:00Z|TSG Hoffenheim|Bayern Munich|Draw
+2026-12-18T20:00:00Z|West Bromwich Albion|Sheffield United|Draw
