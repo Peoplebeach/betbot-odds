@@ -14,3 +14,5 @@
 2026-12-08T19:45:00Z|Queens Park Rangers|Wolverhampton Wanderers|Queens Park Rangers
 2026-12-13T16:30:00Z|TSG Hoffenheim|Bayern Munich|Draw
 2026-12-18T20:00:00Z|West Bromwich Albion|Sheffield United|Draw
+2026-12-19T14:30:00Z|FSV Mainz 05|1. FC Köln|1. FC Köln
+2026-12-19T15:00:00Z|Southampton|Blackburn Rovers|Southampton
