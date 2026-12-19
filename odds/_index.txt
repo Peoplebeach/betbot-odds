@@ -100,3 +100,4 @@ odds/odds_2026-12-11_1737.csv
 odds/odds_2026-12-13_1530.csv
 odds/odds_2026-12-18_1722.csv
 odds/odds_2026-12-19_1350.csv
+odds/odds_2026-12-19_1804.csv
