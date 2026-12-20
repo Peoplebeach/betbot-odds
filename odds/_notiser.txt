@@ -18,3 +18,5 @@
 2026-12-19T15:00:00Z|Southampton|Blackburn Rovers|Southampton
 2026-12-19T19:45:00Z|AS Roma|Juventus|Draw
 2026-12-20T11:30:00Z|Fiorentina|Bologna|Fiorentina
+2026-12-20T17:30:00Z|Getafe|Levante|Draw
+2026-12-20T18:30:00Z|FC Schalke 04|Borussia Monchengladbach|Borussia Monchengladbach
