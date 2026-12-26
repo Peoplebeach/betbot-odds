@@ -20,3 +20,6 @@
 2026-12-20T11:30:00Z|Fiorentina|Bologna|Fiorentina
 2026-12-20T17:30:00Z|Getafe|Levante|Draw
 2026-12-20T18:30:00Z|FC Schalke 04|Borussia Monchengladbach|Borussia Monchengladbach
+2026-12-26T15:00:00Z|Everton|Sunderland|Sunderland
+2026-12-26T15:00:00Z|Stoke City|Wrexham AFC|Draw
+2026-12-26T15:00:00Z|Wolverhampton Wanderers|Swansea City|Swansea City
