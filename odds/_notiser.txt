@@ -23,3 +23,10 @@
 2026-12-26T15:00:00Z|Everton|Sunderland|Sunderland
 2026-12-26T15:00:00Z|Stoke City|Wrexham AFC|Draw
 2026-12-26T15:00:00Z|Wolverhampton Wanderers|Swansea City|Swansea City
+2026-12-29T19:30:00Z|Hull City|Leeds United|Draw
+2026-12-29T19:45:00Z|Middlesbrough|Bolton Wanderers|Bolton Wanderers
+2026-12-29T19:45:00Z|Bristol City|Stoke City|Draw
+2026-12-29T19:45:00Z|Burnley|Lincoln City|Draw
+2026-12-29T20:00:00Z|Birmingham City|Cardiff City|Cardiff City
+2026-12-29T20:15:00Z|Everton|Manchester City|Draw
+2026-12-29T20:15:00Z|Southampton|West Ham United|Southampton
