@@ -30,3 +30,4 @@
 2026-12-29T20:00:00Z|Birmingham City|Cardiff City|Cardiff City
 2026-12-29T20:15:00Z|Everton|Manchester City|Draw
 2026-12-29T20:15:00Z|Southampton|West Ham United|Southampton
+2027-01-02T15:15:00Z|Levante|Valencia|Draw
